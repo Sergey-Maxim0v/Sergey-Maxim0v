@@ -14,5 +14,5 @@
 
 #### Связаться со мной
 * **Telegram:** [@SergeyMaxim0v](https://t.me/SergeyMaxim0v)
-* **Gmail:** [dev9092336062@gmail.com](mailto:dev9092336062@gmail.com)
-* **Портфолио:** [Portfolio](https://sergey-maxim0v.github.io/Portfolio-2023/)
+* **Email:** [dev9092336062@gmail.com](mailto:dev9092336062@gmail.com)
+* **Портфолио:** [Открыть сайт-портфолио](https://sergey-maxim0v.github.io/Portfolio-2023/)
