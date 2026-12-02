@@ -11,4 +11,3 @@
 
 #### Связаться со мной
 * **Telegram:** [@SergeyMaxim0v](https://t.me/SergeyMaxim0v)
-* **Портфолио:** [Открыть сайт-портфолио](https://sergey-maxim0v.github.io/Portfolio-2023/)
